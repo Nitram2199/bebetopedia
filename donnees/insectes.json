@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "verifieLe": "2027-01-01",
+  "insectes": [
+    {
+      "id": "cetoine-doree", "nom": "Cétoine dorée", "latin": "Cetonia aurata", "dessin": "dessins/cetoine-doree.svg",
+      "type": "coléoptère", "couleurs": ["vert", "doré"],
+      "taille": { "min": 14, "max": 21, "texte": "14 à 21 mm" },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10], "pic": [5, 6, 7],
+      "habitat": "Sur les fleurs, surtout les fleurs blanches d'arbustes. Sa larve vit dans les matières végétales en décomposition, comme le compost.",
+      "rarete": "commun",
+      "reconnaitre": "Corps large, vert métallique, avec de petites taches blanches en lignes sur l'arrière du dos. La couleur varie : on trouve aussi des individus cuivrés, bleus ou noirs.",
+      "ressemblante": { "nom": "Cétoine cuivrée (Protaetia cuprea)", "difference": "Elle a une silhouette plus allongée et une couleur bronze, moins brillante." },
+      "anecdote": "Dans le compost, sa larve se déplace sur le dos ! Elle ne mange pas les racines : c'est une alliée du jardinier.",
+      "indices": ["Je brille comme un petit bijou.", "Cherche-moi en plein jour sur les fleurs blanches des arbustes.", "Ma larve adore le compost."],
+      "pique": false, "danger": "Ne pique pas.",
+      "protection": { "nationale": false, "texte": "Pas de protection nationale connue." },
+      "sources": [
+        { "nom": "INPN : fiche cétoine dorée", "url": "https://inpn.mnhn.fr/espece/cd_nom/200410/tab/fiche" },
+        { "nom": "INRAE Ephytia : larves de cétoine", "url": "https://ephytia.inrae.fr/en/C/25159/JardiBiodiv-Scarab-beetle-larvae-cetoine-golden" }
+      ],
+      "aConfirmer": ["Rareté : estimation.", "Protection régionale : non vérifiée."]
+    },
+    {
+      "id": "coccinelle-sept-points", "nom": "Coccinelle à sept points", "latin": "Coccinella septempunctata", "dessin": "dessins/coccinelle-sept-points.svg",
+      "type": "coléoptère", "couleurs": ["rouge", "noir"],
+      "taille": { "min": 5, "max": 8, "texte": "5 à 8 mm" },
+      "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "pic": [],
+      "habitat": "Sur les plantes où vivent des pucerons, partout en France métropolitaine.",
+      "rarete": "commun",
+      "reconnaitre": "Dos rouge avec sept points noirs : trois de chaque côté et un au milieu, près de la tête.",
+      "ressemblante": { "nom": "Coccinelle éclatante (Coccinella magnifica)", "difference": "Très proche ! Ses taches noires sont généralement plus petites. Difficile à distinguer sans loupe." },
+      "anecdote": "Elle mange des pucerons dès le stade larve, et complète son menu avec du pollen une fois adulte.",
+      "indices": ["Je suis toute ronde.", "Cherche-moi sur les plantes couvertes de pucerons.", "Compte bien mes points !"],
+      "pique": false, "danger": "Ne pique pas.",
+      "protection": { "nationale": false, "texte": "Non protégée." },
+      "sources": [
+        { "nom": "INPN : coccinelle à sept points", "url": "https://inpn.mnhn.fr/espece/cd_nom/11165" },
+        { "nom": "INPN : coccinelle éclatante", "url": "https://inpn.mnhn.fr/espece/cd_nom/239126" }
+      ],
+      "aConfirmer": ["Présente toute l'année, mais peu active en hiver."]
+    },
+    {
+      "id": "machaon", "nom": "Machaon", "latin": "Papilio machaon", "dessin": "dessins/machaon.svg",
+      "type": "papillon", "couleurs": ["jaune", "noir"],
+      "taille": { "min": 60, "max": 80, "texte": "Aile avant de 30 à 40 mm" },
+      "mois": [3, 4, 5, 6, 7, 8, 9], "pic": [],
+      "habitat": "Prairies, lisières, clairières et jardins, surtout à la campagne.",
+      "rarete": "commun",
+      "reconnaitre": "Grand papillon jaune quadrillé de noir, avec une bande bleue, une tache rouge et une petite queue à chaque aile arrière.",
+      "ressemblante": { "nom": "Flambé (Iphiclides podalirius)", "difference": "Plus pâle, il porte de longues rayures noires au lieu d'un quadrillage." },
+      "anecdote": "Sa chenille mange les plantes de la famille de la carotte. Il passe l'hiver sous forme de chrysalide.",
+      "indices": ["Mes grandes ailes se terminent par deux petites queues.", "Cherche-moi dans les prairies et les jardins ensoleillés.", "Ma chenille aime les feuilles de carotte."],
+      "pique": false, "danger": "Ne pique pas.",
+      "protection": { "nationale": false, "texte": "Pas de protection nationale trouvée. Des règles régionales peuvent exister." },
+      "sources": [
+        { "nom": "INPN : fiche machaon", "url": "https://inpn.mnhn.fr/espece/cd_nom/54468/tab/fiche" },
+        { "nom": "INPN : habitats du machaon", "url": "https://inpn.mnhn.fr/espece/cd_nom/54468/tab/habitats" }
+      ],
+      "aConfirmer": ["Rareté : estimation (l'INPN le dit commun en zone rurale).", "Protection régionale : non vérifiée.", "Comparaison avec le flambé : à relire dans un guide."]
+    },
+    {
+      "id": "rosalie-des-alpes", "nom": "Rosalie des Alpes", "latin": "Rosalia alpina", "dessin": "dessins/rosalie-des-alpes.svg",
+      "type": "coléoptère", "couleurs": ["bleu", "gris", "noir"],
+      "taille": { "min": 15, "max": 38, "texte": "15 à 38 mm, sans les antennes" },
+      "mois": [6, 7, 8], "pic": [7, 8],
+      "habitat": "Forêts de hêtres en montagne et bois des bords de rivières en plaine. Sa larve vit dans le bois mort des feuillus.",
+      "rarete": "rare",
+      "reconnaitre": "Corps bleu-gris avec des taches noir velouté, et de très longues antennes bleues à touffes noires.",
+      "ressemblante": { "nom": "Aucune espèce vraiment semblable en France", "difference": "Sa couleur bleu-gris tachée de noir la rend facile à reconnaître." },
+      "anecdote": "Malgré son nom, elle ne vit pas que dans les Alpes : on la trouve aussi le long de rivières de plaine.",
+      "indices": ["Mes antennes sont immenses.", "Cherche-moi en été, près des vieux hêtres et du bois mort.", "Regarde-moi sans me toucher : je suis protégée."],
+      "pique": false, "danger": "Ne pique pas.",
+      "protection": { "nationale": true, "texte": "Protégée partout en France (arrêté du 23 avril 2007). Il est interdit de la capturer, de la déranger volontairement ou d'abîmer son habitat." },
+      "sources": [
+        { "nom": "INPN : rosalie des Alpes", "url": "https://inpn.mnhn.fr/espece/cd_nom/12348" },
+        { "nom": "Légifrance : arrêté du 23 avril 2007", "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000465500" },
+        { "nom": "OPIE : bilan 2024 de l'enquête rosalie", "url": "https://enquetes.insectes.org/documents/bilan_rosalie_2024.pdf" }
+      ],
+      "aConfirmer": ["Rareté : estimation, elle varie beaucoup selon les régions.", "Absence d'espèce semblable : à relire dans un guide."]
+    },
+    {
+      "id": "frelon-europeen", "nom": "Frelon européen", "latin": "Vespa crabro", "dessin": "dessins/frelon-europeen.svg",
+      "type": "guêpe et abeille", "couleurs": ["jaune", "roux", "noir"],
+      "taille": { "min": 18, "max": 35, "texte": "Ouvrière 18 à 23 mm, reine 25 à 35 mm" },
+      "mois": [4, 5, 6, 7, 8, 9, 10], "pic": [],
+      "habitat": "Bois, jardins et vergers. Il niche souvent dans un arbre creux, un grenier ou un hangar.",
+      "rarete": "commun",
+      "reconnaitre": "Abdomen surtout jaune à dessins noirs, avec des taches rousses sur la tête et le thorax.",
+      "ressemblante": { "nom": "Frelon asiatique (Vespa velutina)", "difference": "Il est surtout noir, avec le bout des pattes jaune." },
+      "anecdote": "Son nid est fabriqué avec des fibres de bois mâché. La colonie compte au plus quelques centaines d'individus.",
+      "indices": ["Je suis plus gros qu'une guêpe.", "Cherche-moi près des vieux arbres creux.", "Garde tes distances, surtout près de mon nid !"],
+      "pique": true, "danger": "Pique. Ne t'approche pas de son nid. En cas de gêne pour respirer, de malaise, de gonflement du visage ou de piqûre dans la bouche, appelle le 15 ou le 112.",
+      "protection": { "nationale": false, "texte": "Pas de protection nationale connue." },
+      "sources": [
+        { "nom": "MNHN : reconnaître les frelons (PDF)", "url": "https://frelonasiatique.mnhn.fr/wp-content/uploads/sites/10/2021/10/Fiches_Identification_Vespa_velutina_MNHN.pdf" },
+        { "nom": "INPN : frelon asiatique", "url": "https://inpn.mnhn.fr/espece/cd_nom/433589" },
+        { "nom": "CARI : le frelon (PDF)", "url": "https://www.cari.be/IMG/pdf/191_frelon.pdf" }
+      ],
+      "aConfirmer": ["Rareté : estimation.", "Mois de présence : source apicole, pas de période trouvée à l'INPN.", "Protection régionale : non vérifiée."]
+    }
+  ]
+}

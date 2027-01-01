@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><title>Rosalie des Alpes</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bdd7e2"/><stop offset=".55" stop-color="#8fb3c6"/><stop offset="1" stop-color="#6c93aa"/></linearGradient>
+<g id="m"><g fill="none" stroke="#7ba0b5" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M113 72 134 66 144 50M121 94 146 98 154 114M118 120 142 138 146 162"/></g>
+<path id="an" d="M105 42C122 12 166 14 178 58C186 92 182 128 170 164" fill="none" stroke="#9cc0d1" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M105 42C122 12 166 14 178 58C186 92 182 128 170 164" fill="none" stroke="#26282b" stroke-width="9" stroke-dasharray="6 16" stroke-dashoffset="-16"/></g></defs>
+<use href="#m"/><use href="#m" transform="matrix(-1 0 0 1 200 0)"/>
+<path d="M88 48Q86 32 100 32T112 48L109 58H91Z" fill="#84a9bd"/><circle cx="90" cy="45" r="4" fill="#26282b"/><circle cx="110" cy="45" r="4" fill="#26282b"/>
+<path d="M88 54Q100 50 112 54Q122 66 113 80H87Q78 66 88 54Z" fill="url(#b)"/><path d="M92 57Q100 54 108 57Q110 68 100 69T92 57Z" fill="#26282b"/>
+<path d="M78 82Q100 76 122 82C127 112 124 150 113 174Q100 186 87 174C76 150 73 112 78 82Z" fill="url(#b)"/>
+<g fill="#26282b"><ellipse cx="86" cy="94" rx="6.5" ry="7.5"/><ellipse cx="114" cy="94" rx="6.5" ry="7.5"/><path d="M76 118Q88 110 100 117Q112 110 124 118Q125 127 124 132Q111 138 100 131Q89 138 76 132Q75 126 76 118Z"/><ellipse cx="89" cy="158" rx="6" ry="6.5"/><ellipse cx="111" cy="158" rx="6" ry="6.5"/></g>
+<path d="M100 80V180" stroke="#58798c" stroke-width="2"/><path d="M93 78H107L100 88Z" fill="#6c93aa"/></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><title>Coccinelle à sept points</title>
+<defs><radialGradient id="r" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="#f4774f"/><stop offset=".5" stop-color="#d9402f"/><stop offset="1" stop-color="#a52724"/></radialGradient>
+<g id="m"><g fill="none" stroke="#2c2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M138 84 160 74 168 62M150 116 174 118 182 130M138 148 158 162 160 176"/><path d="M112 40Q120 26 130 26" stroke-width="4"/></g></g></defs>
+<use href="#m"/><use href="#m" transform="matrix(-1 0 0 1 200 0)"/>
+<path d="M80 54Q80 32 100 32T120 54Z" fill="#2c2622"/><g fill="#fbf3dd"><circle cx="89" cy="44" r="4"/><circle cx="111" cy="44" r="4"/></g>
+<path d="M62 80Q66 48 100 48T138 80Z" fill="#2c2622"/><path d="M68 74Q68 58 84 53Q86 68 68 74ZM132 74Q132 58 116 53Q114 68 132 74Z" fill="#fbf3dd"/>
+<path d="M100 70C140 68 158 96 156 124C154 154 130 178 100 178S46 154 44 124C42 96 60 68 100 70Z" fill="url(#r)"/>
+<path d="M100 72V177" stroke="#7c1e1d" stroke-width="2.5"/>
+<g fill="#2c2622"><path d="M100 70Q114 72 113 84Q110 95 100 95T87 84Q86 72 100 70Z"/><circle cx="68" cy="106" r="9.5"/><circle cx="132" cy="106" r="9.5"/><circle cx="82" cy="130" r="10.5"/><circle cx="118" cy="130" r="10.5"/><circle cx="74" cy="154" r="8"/><circle cx="126" cy="154" r="8"/></g>
+<g fill="#fbf3dd"><circle cx="85" cy="76" r="3.5"/><circle cx="115" cy="76" r="3.5"/></g>
+<path d="M56 108Q58 90 74 82" stroke="#ffc3a4" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/></svg>

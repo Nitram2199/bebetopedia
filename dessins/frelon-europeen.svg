@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><title>Frelon européen</title>
+<defs><linearGradient id="j" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e0a428"/><stop offset=".45" stop-color="#fbd252"/><stop offset="1" stop-color="#dd9d25"/></linearGradient>
+<clipPath id="c"><path id="ab" d="M90 98Q100 94 110 98C130 108 132 142 100 188C68 142 70 108 90 98Z"/></clipPath>
+<g id="m"><g fill="none" stroke="#7c3f22" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M114 66 136 54 142 34M118 78 148 88 158 106M112 92 138 122 140 148"/></g>
+<path d="M108 32Q116 12 134 12" stroke="#8c4625" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M114 74C140 70 178 92 190 122C194 134 182 138 168 130C148 120 126 104 112 86Z" fill="#dba654" fill-opacity=".62" stroke="#9a6430" stroke-width="2"/>
+<path d="M114 77 184 126M128 86 172 104M134 96 164 122" stroke="#9a6430" stroke-width="1.8" fill="none"/></g></defs>
+<use href="#m"/><use href="#m" transform="matrix(-1 0 0 1 200 0)"/>
+<use href="#ab" fill="url(#j)"/><g clip-path="url(#c)"><path d="M66 90H134V109Q100 117 66 109Z" fill="#7e3a21"/>
+<path d="M66 118Q100 124 134 118V126Q118 128 112 127L106 136 100 128 94 136 88 127Q80 128 66 126ZM66 139Q100 145 134 139V146Q116 149 110 148L105 156 100 149 95 156 90 148Q82 149 66 146ZM66 159Q100 165 134 159V165H66Z" fill="#33241d"/></g>
+<path d="M82 54Q100 46 118 54Q128 76 110 96Q100 101 90 96Q72 76 82 54Z" fill="#40261c"/><path d="M84 58Q90 53 95 53L90 76ZM116 58Q110 53 105 53L110 76Z" fill="#96492a"/><ellipse cx="100" cy="87" rx="9" ry="5" fill="#96492a"/>
+<path d="M78 40Q78 22 100 22T122 40Q120 54 100 54T78 40Z" fill="#a95329"/><path d="M87 30Q100 18 113 30Q110 40 100 40T87 30Z" fill="#f5c646"/><ellipse cx="82" cy="39" rx="5.5" ry="9" fill="#33241d" transform="rotate(14 82 39)"/><ellipse cx="118" cy="39" rx="5.5" ry="9" fill="#33241d" transform="rotate(-14 118 39)"/></svg>

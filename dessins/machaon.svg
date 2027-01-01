@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><title>Machaon</title>
+<defs>
+<path id="a" d="M103 84C118 56 150 34 188 34C194 36 194 42 191 48C186 68 182 88 176 104C156 114 126 112 104 104Z"/>
+<path id="b" d="M104 98C126 100 148 104 166 110C172 124 170 138 161 148C156 156 156 168 158 182C158 188 151 189 149 183C147 174 145 164 140 160C126 164 112 148 104 122Z"/>
+<clipPath id="ca"><use href="#a"/></clipPath><clipPath id="cb"><use href="#b"/></clipPath>
+<g id="m">
+<use href="#b" fill="#f4d868"/><g clip-path="url(#cb)">
+<path d="M172 108Q166 130 148 142Q130 150 112 136L120 176 170 196Z" fill="#2d2925"/>
+<path d="M164 118Q157 134 144 141Q133 146 122 142" stroke="#5c8fbd" stroke-width="8" fill="none" stroke-dasharray="9 2.5"/>
+<g fill="#f4d868"><circle cx="164" cy="138" r="4"/><circle cx="154" cy="149" r="4"/><circle cx="142" cy="154" r="4"/></g>
+<path d="M104 104 166 108M104 110 160 124M106 116 142 138" stroke="#2d2925" stroke-width="2" fill="none"/></g>
+<circle cx="120" cy="143" r="7" fill="#c9482f"/><path d="M114 139Q119 133 126 138" stroke="#5c8fbd" stroke-width="3" fill="none"/>
+<use href="#a" fill="#f9df78"/><g clip-path="url(#ca)">
+<path d="M102 82 126 54 128 108 102 108Z" fill="#2d2925" opacity=".9"/>
+<path d="M194 30 172 110" stroke="#2d2925" stroke-width="25"/><path d="M104 84C118 54 150 33 190 33" stroke="#2d2925" stroke-width="8" fill="none"/>
+<path d="M126 82 184 46M126 88 180 62M126 93 176 78M126 98 172 94" stroke="#2d2925" stroke-width="2.4"/>
+<path d="M138 44 143 64M152 38 157 58" stroke="#2d2925" stroke-width="8"/>
+<g fill="#f9df78"><ellipse cx="185" cy="47" rx="3" ry="4.5"/><ellipse cx="182" cy="60" rx="3.2" ry="4.5"/><ellipse cx="178" cy="73" rx="3.4" ry="4.5"/><ellipse cx="174" cy="86" rx="3.4" ry="4.5"/><ellipse cx="170" cy="98" rx="3.4" ry="4"/></g></g>
+<path d="M102 62Q108 42 122 32" stroke="#2d2925" stroke-width="2.6" fill="none"/><circle cx="123" cy="31" r="3.6" fill="#2d2925"/></g></defs>
+<use href="#m"/><use href="#m" transform="matrix(-1 0 0 1 200 0)"/>
+<ellipse cx="100" cy="116" rx="6.5" ry="32" fill="#2d2925"/><ellipse cx="100" cy="84" rx="9" ry="17" fill="#2d2925"/><circle cx="100" cy="65" r="7.5" fill="#2d2925"/>
+<path d="M95 78V94M105 78V94M96 106V138M104 106V138" stroke="#f4d868" stroke-width="2.6" stroke-linecap="round"/></svg>

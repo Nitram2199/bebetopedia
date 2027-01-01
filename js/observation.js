@@ -1,4 +1,5 @@
 // Le formulaire « Je l'ai vu ! », pour ajouter ou modifier une observation.
+// Avec insecte = null, il enregistre un insecte inconnu : la photo est alors obligatoire.
 import { $, esc, aujourdhui, bulle, nouvelId, ouvrirFeuille, fermerFeuille, adressePhoto } from './outils.js';
 import { enregistrer, supprimer, lirePhoto } from './base.js';
 import { compresser } from './photos.js';
@@ -8,11 +9,12 @@ export async function ouvrirObservation(insecte, existante) {
   const ancienne = existante?.aPhoto ? await lirePhoto(existante.id) : null;
   let photo; // undefined : inchangée ; null : enlevée ; objet : nouvelle photo
   let occupe = false;
+  const protege = insecte?.protection.nationale;
   const f = ouvrirFeuille(`
     <form>
-      <h2>${existante ? 'Modifier mon observation' : 'Je l\'ai vu !'}</h2>
-      <p class="rappel ${insecte.protection.nationale ? 'dore' : ''}">${insecte.protection.nationale ? '<b>Espèce protégée :</b> pas de capture, pas de dérangement.' : 'On observe sans capturer.'}</p>
-      <fieldset><legend>Photo (facultative)</legend>
+      <h2>${existante ? 'Modifier mon observation' : insecte ? 'Je l\'ai vu !' : 'Insecte inconnu'}</h2>
+      <p class="rappel ${protege ? 'dore' : ''}">${protege ? '<b>Espèce protégée :</b> pas de capture, pas de dérangement.' : 'On observe sans capturer.'}</p>
+      <fieldset><legend>Photo ${insecte ? '(facultative)' : ''}</legend>
         <div id="apercu"></div>
         <div class="duo">
           <label class="second">Appareil photo<input type="file" accept="image/*" capture="environment" data-photo></label>
@@ -56,11 +58,12 @@ export async function ouvrirObservation(insecte, existante) {
   form.onsubmit = async (e) => {
     e.preventDefault();
     if (occupe) return;
+    if (!insecte && !(photo ?? (photo === undefined && ancienne))) { erreur.textContent = 'Ajoute une photo pour pouvoir l\'identifier plus tard.'; return; }
     occupe = valider.disabled = true;
-    const premiere = !existante && observationsDe(insecte.id).length === 0;
+    const premiere = insecte && !existante && observationsDe(insecte.id).length === 0;
     const maintenant = Date.now();
     const o = {
-      id: existante?.id ?? nouvelId(), insecteId: insecte.id,
+      id: existante?.id ?? nouvelId(), insecteId: insecte?.id ?? null,
       date: form.elements.date.value, lieu: form.elements.lieu.value.trim(), note: form.elements.note.value.trim(),
       aPhoto: photo === undefined ? !!ancienne : !!photo,
       creeLe: existante?.creeLe ?? maintenant, modifieLe: maintenant,
@@ -75,12 +78,13 @@ export async function ouvrirObservation(insecte, existante) {
     }
     fermerFeuille();
     navigator.storage?.persist?.().catch(() => {}); // demande au téléphone de ne pas effacer le carnet
+    if (!insecte && location.hash !== '#/inconnus') { location.hash = '#/inconnus'; bulle('Insecte inconnu enregistré'); return; }
     await afficher();
     if (premiere) { scrollTo(0, 0); feter(insecte); } else bulle(existante ? 'Observation modifiée' : 'Nouvelle observation ajoutée');
   };
   $('#annuler', f).onclick = fermerFeuille;
   if (existante) $('#supprimer', f).onclick = async () => {
-    const derniere = observationsDe(insecte.id).length === 1;
+    const derniere = insecte && observationsDe(insecte.id).length === 1;
     if (!confirm('Supprimer cette observation et sa photo ?' + (derniere ? ' L\'insecte redeviendra une silhouette.' : ''))) return;
     try { await supprimer(existante.id); } catch (e) { console.error(e); erreur.textContent = 'La suppression a échoué. Réessaie.'; return; }
     fermerFeuille(); await afficher(); bulle('Observation supprimée');
@@ -88,7 +92,7 @@ export async function ouvrirObservation(insecte, existante) {
 }
 
 // Petite animation de découverte.
-function feter(i) {
+export function feter(i) {
   const zone = $('#fete');
   const n = new Set(etat.observations.map((o) => o.insecteId));
   const eclats = Array.from({ length: 14 }, (_, k) => `<i style="--a:${(k * 360) / 14}deg;--d:${(k % 3) * 0.08}s"></i>`).join('');

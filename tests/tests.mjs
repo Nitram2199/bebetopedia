@@ -1,4 +1,4 @@
-// Usage : node tests/tests.mjs parcours | hors-ligne | sauvegarde | donnees   (Node + Playwright)
+// Usage : node tests/tests.mjs parcours | hors-ligne | sauvegarde | recherche | inconnus | donnees   (Node + Playwright)
 import { createRequire } from 'node:module';
 import http from 'node:http';
 import fs from 'node:fs';
@@ -14,7 +14,7 @@ if (quoi === 'donnees') {
     assert.match(i.id, /^[a-z0-9-]+$/);
     assert.ok(fs.existsSync(racine + i.dessin), i.dessin);
     assert.ok(['commun', 'peu commun', 'rare'].includes(i.rarete), i.rarete);
-    assert.ok(i.mois.length && i.mois.every((m) => m >= 1 && m <= 12) && i.pic.every((m) => i.mois.includes(m)), i.id + ' : mois');
+    assert.ok(i.mois.length && i.mois.every((m) => m >= 1 && m <= 12) && i.pic.every((m) => i.mois.includes(m)) && i.moisRares.every((m) => m >= 1 && m <= 12 && !i.mois.includes(m)), i.id + ' : mois');
     assert.ok(i.taille.min <= i.taille.max && i.indices.length && i.couleurs.length && i.ressemblante.nom);
     assert.ok(i.sources.length && i.sources.every((s) => s.url.startsWith('https://')), i.id + ' : sources');
   }
@@ -49,7 +49,51 @@ const ajouter = async (id, { avecPhoto, lieu = '', note = '' } = {}) => {
 };
 const photos = () => p.evaluate(() => new Promise((ok) => { const r = indexedDB.open('bebetopedia'); r.onsuccess = () => { const q = r.result.transaction('photos').objectStore('photos').getAll(); q.onsuccess = () => { ok(q.result.map((x) => ({ id: x.id, taille: x.octets.byteLength, debut: [...new Uint8Array(x.octets).slice(0, 2)] }))); r.result.close(); }; }; }));
 
+const inconnu = async (lieu) => {
+  await p.goto(site + '#/inconnus'); await p.click('#nouveau'); await p.locator('[data-photo]').nth(1).setInputFiles(photo); await p.waitForSelector('#apercu img');
+  await p.fill('[name=lieu]', lieu); await p.click('form .principal'); await p.waitForSelector('dialog', { state: 'hidden' }); await p.waitForSelector('.obs img');
+};
+
 const essais = {
+  async recherche() {
+    const { insectes } = JSON.parse(fs.readFileSync(racine + 'donnees/insectes.json', 'utf8'));
+    await p.goto(site + '#/identifier'); await p.waitForSelector('.puce'); const ids = () => p.locator('#resultats a').evaluateAll((l) => l.map((a) => a.dataset.id));
+    assert.equal((await ids()).length, insectes.length); await capture('10-identifier');
+    await p.click('.puce:has-text("Rouge")'); await p.click('.puce:has-text("Noir")'); await p.click('.puce:has-text("Petit")');
+    assert.deepEqual(await ids(), insectes.filter((i) => ['rouge', 'noir'].every((c) => i.couleurs.includes(c)) && i.taille.min < 15).map((i) => i.id)); assert.ok((await ids()).includes('gendarme'));
+    await p.click('.puce:has-text("Punaise")'); assert.ok(!(await ids()).includes('coccinelle-sept-points')); await capture('11-resultats');
+    await p.selectOption('#mois', '1'); assert.equal((await ids()).length, 0);
+    await p.selectOption('#mois', '6'); await p.click('[data-id=gendarme]'); await p.waitForSelector('dl'); assert.match(await p.innerText('h1'), /Gendarme/);
+    await p.click('.retour'); await p.waitForSelector('.puce'); assert.ok((await ids()).includes('gendarme') && (await ids()).length < 5); // filtres gardés
+    await p.click('#effacer'); assert.equal((await ids()).length, insectes.length);
+    await ajouter('citron'); await p.click('#fete button');
+    for (const [mois, jour] of [[1, '2026-01-15'], [6, '2026-06-15']]) {
+      const q = await ctx.newPage(); await q.clock.setFixedTime(new Date(jour + 'T12:00:00')); await q.goto(site + '#/moment'); await q.waitForSelector('.bloc');
+      const vus = await q.locator('.bloc').evaluateAll((b) => b.map((x) => [x.querySelector('h2').firstChild.textContent.trim(), [...x.querySelectorAll('a')].map((a) => a.hash.split('/')[2])]));
+      const attendu = insectes.filter((i) => i.mois.includes(mois)).map((i) => i.id);
+      assert.deepEqual(vus.filter(([t]) => t !== 'Plus discrets').flatMap(([, l]) => l).sort(), attendu.sort());
+      if (mois === 6) { assert.equal(vus[0][0], 'À trouver'); assert.deepEqual(vus[1], ['Déjà trouvés', ['citron']]); }
+      if (captures) await q.screenshot({ path: `${captures}/12-mois-${mois}.png` }); await q.close();
+    }
+    await p.setViewportSize({ width: 320, height: 568 });
+    for (const a of ['#/', '#/identifier', '#/moment', '#/inconnus', '#/carnet']) { await p.goto(site + a); await p.waitForTimeout(150); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#barre a')].every((x) => x.scrollWidth <= x.clientWidth)), a); }
+    await capture('13-petit');
+    if (captures) for (const id of ['lucane-cerf-volant', 'mante-religieuse', 'abeille-domestique']) { await p.setViewportSize({ width: 390, height: 844 }); await p.goto(site + '#/insecte/' + id); await p.click('#reveler'); await p.waitForSelector('dl'); await p.screenshot({ path: `${captures}/14-${id}.png`, fullPage: true }); }
+  },
+  async inconnus() {
+    await p.goto(site + '#/inconnus'); await p.click('#nouveau'); await p.click('form .principal'); assert.match(await p.innerText('.erreur'), /photo/); await p.click('#annuler');
+    await inconnu('Chemin'); await inconnu('Mare'); await capture('15-inconnus'); assert.equal(await p.locator('.obs').count(), 2);
+    await p.goto(site + '#/'); await p.waitForSelector('.case'); assert.match(await p.innerText('.compteur'), /^0\//);
+    for (const [lieu, n] of [['Chemin', 1], ['Mare', 2]]) {
+      await p.goto(site + '#/inconnus'); await p.locator('.obs', { hasText: lieu }).locator('[data-rattacher]').click(); await p.fill('#recherche', 'deprimee'); assert.equal(await p.locator('#especes li:visible').count(), 1);
+      if (n === 1) await capture('16-rattacher');
+      await p.click('#especes li:visible button'); if (n === 1) await p.click('#fete button'); else assert.ok(await p.locator('#fete').isHidden());
+      await p.waitForFunction((k) => document.querySelectorAll('.obs img').length === k, n); assert.match(await p.innerText('h1'), /Libellule déprimée/);
+    }
+    await p.goto(site + '#/inconnus'); await p.waitForSelector('#nouveau'); assert.equal(await p.locator('.obs').count(), 0); assert.equal((await photos()).length, 2);
+    await p.goto(site + '#/identifier'); await p.click('#inconnu'); await p.locator('[data-photo]').nth(0).setInputFiles(photo); await p.waitForSelector('#apercu img'); await p.click('form .principal'); await p.waitForSelector('.obs img'); assert.match(p.url(), /inconnus/);
+    p.on('dialog', (d) => d.accept()); await p.click('[data-modifier]'); await p.click('#supprimer'); await p.waitForFunction(() => !document.querySelector('.obs')); assert.equal((await photos()).length, 2);
+  },
   async parcours() {
     const n = await p.locator('.case').count();
     assert.match(await p.innerText('.compteur'), new RegExp(`^0/${n}`)); await capture('1-collection');
@@ -92,7 +136,7 @@ const essais = {
   },
   async sauvegarde() {
     await ajouter('machaon', { avecPhoto: true, lieu: 'Pré', note: 'Été, « magnifique »' }); await p.click('#fete button');
-    await ajouter('cetoine-doree', { lieu: 'Parc' }); await p.click('#fete button');
+    await ajouter('cetoine-doree', { lieu: 'Parc' }); await p.click('#fete button'); await inconnu('Chemin');
     const avant = await photos();
     await p.goto(site + '#/carnet'); await p.waitForSelector('#exporter'); await capture('9-carnet'); await p.click('#exporter'); await p.waitForSelector('#telecharger');
     const [d] = await Promise.all([p.waitForEvent('download'), p.click('#telecharger')]);

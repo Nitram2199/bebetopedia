@@ -25,7 +25,7 @@ export function pageCarnet(page) {
     <section class="carte"><h2>Affichage</h2>
       <label class="bascule"><input type="checkbox" id="noms" ${etat.nomsVisibles ? 'checked' : ''}> Montrer les noms des insectes pas encore trouvés</label></section>
     <section class="carte"><h2>Bien observer</h2>
-      <p>On regarde, on photographie, on ne capture pas. Ne touche pas aux nids et remets en place les pierres et le bois mort.</p>
+      <p>On regarde, on photographie, on ne capture pas, surtout les espèces protégées. Ne touche pas aux nids et remets en place les pierres et le bois mort.</p>
       <p>Les fiches ne remplacent pas l'avis d'un spécialiste. Leurs sources sont indiquées en bas de chacune.</p></section>
     <p class="rappel">Aucun compte, aucun suivi : rien n'est envoyé sur Internet.</p>`;
 

@@ -3,101 +3,1674 @@
   "verifieLe": "2027-01-01",
   "insectes": [
     {
-      "id": "cetoine-doree", "nom": "Cétoine dorée", "latin": "Cetonia aurata", "dessin": "dessins/cetoine-doree.svg",
-      "type": "coléoptère", "couleurs": ["vert", "doré"],
-      "taille": { "min": 14, "max": 21, "texte": "14 à 21 mm" },
-      "mois": [3, 4, 5, 6, 7, 8, 9, 10], "pic": [5, 6, 7],
+      "id": "cetoine-doree",
+      "nom": "Cétoine dorée",
+      "latin": "Cetonia aurata",
+      "dessin": "dessins/cetoine-doree.svg",
+      "type": "coléoptère",
+      "couleurs": [
+        "vert",
+        "doré"
+      ],
+      "taille": {
+        "min": 14,
+        "max": 21,
+        "texte": "14 à 21 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10],
+      "pic": [5, 6, 7],
       "habitat": "Sur les fleurs, surtout les fleurs blanches d'arbustes. Sa larve vit dans les matières végétales en décomposition, comme le compost.",
       "rarete": "commun",
       "reconnaitre": "Corps large, vert métallique, avec de petites taches blanches en lignes sur l'arrière du dos. La couleur varie : on trouve aussi des individus cuivrés, bleus ou noirs.",
-      "ressemblante": { "nom": "Cétoine cuivrée (Protaetia cuprea)", "difference": "Elle a une silhouette plus allongée et une couleur bronze, moins brillante." },
+      "ressemblante": {
+        "nom": "Cétoine cuivrée (Protaetia cuprea)",
+        "difference": "Elle a une silhouette plus allongée et une couleur bronze, moins brillante."
+      },
       "anecdote": "Dans le compost, sa larve se déplace sur le dos ! Elle ne mange pas les racines : c'est une alliée du jardinier.",
-      "indices": ["Je brille comme un petit bijou.", "Cherche-moi en plein jour sur les fleurs blanches des arbustes.", "Ma larve adore le compost."],
-      "pique": false, "danger": "Ne pique pas.",
-      "protection": { "nationale": false, "texte": "Pas de protection nationale connue." },
-      "sources": [
-        { "nom": "INPN : fiche cétoine dorée", "url": "https://inpn.mnhn.fr/espece/cd_nom/200410/tab/fiche" },
-        { "nom": "INRAE Ephytia : larves de cétoine", "url": "https://ephytia.inrae.fr/en/C/25159/JardiBiodiv-Scarab-beetle-larvae-cetoine-golden" }
+      "indices": [
+        "Je brille comme un petit bijou.",
+        "Cherche-moi en plein jour sur les fleurs blanches des arbustes.",
+        "Ma larve adore le compost."
       ],
-      "aConfirmer": ["Rareté : estimation.", "Protection régionale : non vérifiée."]
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "texte": "Pas de protection nationale connue.",
+        "regionale": null
+      },
+      "sources": [
+        {
+          "nom": "INPN : fiche cétoine dorée",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/200410/tab/fiche"
+        },
+        {
+          "nom": "INRAE Ephytia : larves de cétoine",
+          "url": "https://ephytia.inrae.fr/en/C/25159/JardiBiodiv-Scarab-beetle-larvae-cetoine-golden"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Protection régionale : non vérifiée."
+      ],
+      "moisRares": []
     },
     {
-      "id": "coccinelle-sept-points", "nom": "Coccinelle à sept points", "latin": "Coccinella septempunctata", "dessin": "dessins/coccinelle-sept-points.svg",
-      "type": "coléoptère", "couleurs": ["rouge", "noir"],
-      "taille": { "min": 5, "max": 8, "texte": "5 à 8 mm" },
-      "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "pic": [],
+      "id": "coccinelle-sept-points",
+      "nom": "Coccinelle à sept points",
+      "latin": "Coccinella septempunctata",
+      "dessin": "dessins/coccinelle-sept-points.svg",
+      "type": "coléoptère",
+      "couleurs": [
+        "rouge",
+        "noir"
+      ],
+      "taille": {
+        "min": 5,
+        "max": 8,
+        "texte": "5 à 8 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "pic": [],
       "habitat": "Sur les plantes où vivent des pucerons, partout en France métropolitaine.",
       "rarete": "commun",
       "reconnaitre": "Dos rouge avec sept points noirs : trois de chaque côté et un au milieu, près de la tête.",
-      "ressemblante": { "nom": "Coccinelle éclatante (Coccinella magnifica)", "difference": "Très proche ! Ses taches noires sont généralement plus petites. Difficile à distinguer sans loupe." },
+      "ressemblante": {
+        "nom": "Coccinelle éclatante (Coccinella magnifica)",
+        "difference": "Très proche ! Ses taches noires sont généralement plus petites. Difficile à distinguer sans loupe."
+      },
       "anecdote": "Elle mange des pucerons dès le stade larve, et complète son menu avec du pollen une fois adulte.",
-      "indices": ["Je suis toute ronde.", "Cherche-moi sur les plantes couvertes de pucerons.", "Compte bien mes points !"],
-      "pique": false, "danger": "Ne pique pas.",
-      "protection": { "nationale": false, "texte": "Non protégée." },
-      "sources": [
-        { "nom": "INPN : coccinelle à sept points", "url": "https://inpn.mnhn.fr/espece/cd_nom/11165" },
-        { "nom": "INPN : coccinelle éclatante", "url": "https://inpn.mnhn.fr/espece/cd_nom/239126" }
+      "indices": [
+        "Je suis toute ronde.",
+        "Cherche-moi sur les plantes couvertes de pucerons.",
+        "Compte bien mes points !"
       ],
-      "aConfirmer": ["Présente toute l'année, mais peu active en hiver."]
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "texte": "Non protégée.",
+        "regionale": null
+      },
+      "sources": [
+        {
+          "nom": "INPN : coccinelle à sept points",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/11165"
+        },
+        {
+          "nom": "INPN : coccinelle éclatante",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/239126"
+        }
+      ],
+      "aConfirmer": [
+        "Protection régionale : non vérifiée."
+      ],
+      "moisRares": [12, 1, 2],
+      "moisNote": "Visible toute l'année, mais peu active en hiver."
     },
     {
-      "id": "machaon", "nom": "Machaon", "latin": "Papilio machaon", "dessin": "dessins/machaon.svg",
-      "type": "papillon", "couleurs": ["jaune", "noir"],
-      "taille": { "min": 60, "max": 80, "texte": "Aile avant de 30 à 40 mm" },
-      "mois": [3, 4, 5, 6, 7, 8, 9], "pic": [],
-      "habitat": "Prairies, lisières, clairières et jardins, surtout à la campagne.",
+      "id": "lucane-cerf-volant",
+      "nom": "Lucane cerf-volant",
+      "latin": "Lucanus cervus",
+      "dessin": "dessins/lucane-cerf-volant.svg",
+      "type": "coléoptère",
+      "couleurs": [
+        "brun",
+        "noir"
+      ],
+      "taille": {
+        "min": 20,
+        "max": 90,
+        "texte": "20 à 90 mm, mandibules comprises"
+      },
+      "mois": [6, 7, 8],
+      "pic": [6, 7],
+      "moisRares": [],
+      "habitat": "Bois, parcs et haies avec de vieux chênes. Sa larve vit sous les souches en décomposition.",
+      "rarete": "peu commun",
+      "reconnaitre": "Très grand coléoptère brun foncé. Le mâle porte d'énormes mandibules en forme de bois de cerf.",
+      "ressemblante": {
+        "nom": "Femelle de lucane, dite « biche »",
+        "difference": "Même espèce, mais plus petite et avec de courtes mandibules."
+      },
+      "anecdote": "Sa larve vit plusieurs années dans le bois pourri avant de devenir adulte. Laisser les vieilles souches en place l'aide beaucoup.",
+      "indices": [
+        "Je porte des « bois » sur la tête.",
+        "Cherche-moi au crépuscule, en juin et juillet.",
+        "J'aime les vieux chênes."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas. Le mâle peut pincer si on le saisit.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale, mais l'espèce est suivie au niveau européen (directive Habitats)."
+      },
+      "sources": [
+        {
+          "nom": "INPN : lucane cerf-volant",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/10502"
+        },
+        {
+          "nom": "OPIE : enquête lucane",
+          "url": "https://enquetes.insectes.org/documents/bilan_lucane_complet.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Taille : l'INPN donne 20 à 90 mm, l'OPIE environ 35 à 85 mm pour le mâle et 20 à 50 mm pour la femelle.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "hanneton-commun",
+      "nom": "Hanneton commun",
+      "latin": "Melolontha melolontha",
+      "dessin": "dessins/hanneton-commun.svg",
+      "type": "coléoptère",
+      "couleurs": [
+        "brun",
+        "blanc"
+      ],
+      "taille": {
+        "min": 20,
+        "max": 30,
+        "texte": "20 à 30 mm"
+      },
+      "mois": [4, 5, 6],
+      "pic": [5],
+      "moisRares": [],
+      "habitat": "Jardins, prairies et lisières. Les adultes mangent des feuilles d'arbres, les larves des racines.",
       "rarete": "commun",
-      "reconnaitre": "Grand papillon jaune quadrillé de noir, avec une bande bleue, une tache rouge et une petite queue à chaque aile arrière.",
-      "ressemblante": { "nom": "Flambé (Iphiclides podalirius)", "difference": "Plus pâle, il porte de longues rayures noires au lieu d'un quadrillage." },
-      "anecdote": "Sa chenille mange les plantes de la famille de la carotte. Il passe l'hiver sous forme de chrysalide.",
-      "indices": ["Mes grandes ailes se terminent par deux petites queues.", "Cherche-moi dans les prairies et les jardins ensoleillés.", "Ma chenille aime les feuilles de carotte."],
-      "pique": false, "danger": "Ne pique pas.",
-      "protection": { "nationale": false, "texte": "Pas de protection nationale trouvée. Des règles régionales peuvent exister." },
-      "sources": [
-        { "nom": "INPN : fiche machaon", "url": "https://inpn.mnhn.fr/espece/cd_nom/54468/tab/fiche" },
-        { "nom": "INPN : habitats du machaon", "url": "https://inpn.mnhn.fr/espece/cd_nom/54468/tab/habitats" }
+      "reconnaitre": "Dos brun-roux, triangles blancs sur les flancs, pointe au bout du corps et antennes en éventail.",
+      "ressemblante": {
+        "nom": "Hanneton forestier (Melolontha hippocastani)",
+        "difference": "Presque identique. Il faut regarder de près la forme de la pointe au bout du corps."
+      },
+      "anecdote": "Sa larve, le « ver blanc », grandit sous terre pendant environ trois ans.",
+      "indices": [
+        "Mes antennes s'ouvrent en éventail.",
+        "Cherche-moi le soir, au mois de mai.",
+        "Ma larve s'appelle le ver blanc."
       ],
-      "aConfirmer": ["Rareté : estimation (l'INPN le dit commun en zone rurale).", "Protection régionale : non vérifiée.", "Comparaison avec le flambé : à relire dans un guide."]
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : fiche hanneton commun",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/10877/tab/fiche"
+        },
+        {
+          "nom": "INRAE Ephytia : hanneton commun",
+          "url": "https://ephytia.inrae.fr/fr/C/20317/Forets-Hanneton-commun"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Comparaison avec l'espèce ressemblante : à relire dans un guide.",
+        "Mois : l'INPN indique mai et juin, d'autres sources avril et mai.",
+        "Protection régionale : non vérifiée."
+      ]
     },
     {
-      "id": "rosalie-des-alpes", "nom": "Rosalie des Alpes", "latin": "Rosalia alpina", "dessin": "dessins/rosalie-des-alpes.svg",
-      "type": "coléoptère", "couleurs": ["bleu", "gris", "noir"],
-      "taille": { "min": 15, "max": 38, "texte": "15 à 38 mm, sans les antennes" },
-      "mois": [6, 7, 8], "pic": [7, 8],
+      "id": "carabe-dore",
+      "nom": "Carabe doré",
+      "latin": "Carabus auratus",
+      "dessin": "dessins/carabe-dore.svg",
+      "type": "coléoptère",
+      "couleurs": [
+        "vert",
+        "doré"
+      ],
+      "taille": {
+        "min": 17,
+        "max": 30,
+        "texte": "17 à 30 mm"
+      },
+      "mois": [3, 4, 5, 6, 9, 10],
+      "pic": [4, 5],
+      "moisRares": [],
+      "moisNote": "Surtout au printemps, parfois en automne.",
+      "habitat": "Prairies, jardins et cultures. Rarement en forêt.",
+      "rarete": "peu commun",
+      "reconnaitre": "Corps allongé vert doré, trois côtes en relief sur chaque moitié du dos et pattes rousses.",
+      "ressemblante": {
+        "nom": "Carabe à reflets dorés (Carabus auronitens)",
+        "difference": "Il vit surtout en forêt et son thorax est le plus souvent rougeâtre."
+      },
+      "anecdote": "On le surnomme « la jardinière ». Il a beaucoup reculé dans les grandes cultures de céréales.",
+      "indices": [
+        "Je cours vite sur le sol.",
+        "Cherche-moi au printemps, dans les jardins et les prés.",
+        "Je suis long, vert et doré."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas. Il peut mordre ou projeter un liquide irritant si on le saisit.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : carabe doré",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/8358"
+        },
+        {
+          "nom": "INPN : carabe à reflets dorés",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/8369/tab/fiche"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Mois : l'INPN dit « surtout au printemps, parfois en automne ». Les mois exacts sont une estimation.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "rosalie-des-alpes",
+      "nom": "Rosalie des Alpes",
+      "latin": "Rosalia alpina",
+      "dessin": "dessins/rosalie-des-alpes.svg",
+      "type": "coléoptère",
+      "couleurs": [
+        "bleu",
+        "gris",
+        "noir"
+      ],
+      "taille": {
+        "min": 15,
+        "max": 38,
+        "texte": "15 à 38 mm, sans les antennes"
+      },
+      "mois": [6, 7, 8],
+      "pic": [7, 8],
       "habitat": "Forêts de hêtres en montagne et bois des bords de rivières en plaine. Sa larve vit dans le bois mort des feuillus.",
       "rarete": "rare",
       "reconnaitre": "Corps bleu-gris avec des taches noir velouté, et de très longues antennes bleues à touffes noires.",
-      "ressemblante": { "nom": "Aucune espèce vraiment semblable en France", "difference": "Sa couleur bleu-gris tachée de noir la rend facile à reconnaître." },
+      "ressemblante": {
+        "nom": "Aucune espèce vraiment semblable en France",
+        "difference": "Sa couleur bleu-gris tachée de noir la rend facile à reconnaître."
+      },
       "anecdote": "Malgré son nom, elle ne vit pas que dans les Alpes : on la trouve aussi le long de rivières de plaine.",
-      "indices": ["Mes antennes sont immenses.", "Cherche-moi en été, près des vieux hêtres et du bois mort.", "Regarde-moi sans me toucher : je suis protégée."],
-      "pique": false, "danger": "Ne pique pas.",
-      "protection": { "nationale": true, "texte": "Protégée partout en France (arrêté du 23 avril 2007). Il est interdit de la capturer, de la déranger volontairement ou d'abîmer son habitat." },
-      "sources": [
-        { "nom": "INPN : rosalie des Alpes", "url": "https://inpn.mnhn.fr/espece/cd_nom/12348" },
-        { "nom": "Légifrance : arrêté du 23 avril 2007", "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000465500" },
-        { "nom": "OPIE : bilan 2024 de l'enquête rosalie", "url": "https://enquetes.insectes.org/documents/bilan_rosalie_2024.pdf" }
+      "indices": [
+        "Mes antennes sont immenses.",
+        "Cherche-moi en été, près des vieux hêtres et du bois mort.",
+        "Regarde-moi sans me toucher : je suis protégée."
       ],
-      "aConfirmer": ["Rareté : estimation, elle varie beaucoup selon les régions.", "Absence d'espèce semblable : à relire dans un guide."]
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": true,
+        "texte": "Protégée partout en France (arrêté du 23 avril 2007). Il est interdit de la capturer, de la déranger volontairement ou d'abîmer son habitat.",
+        "regionale": null
+      },
+      "sources": [
+        {
+          "nom": "INPN : rosalie des Alpes",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/12348"
+        },
+        {
+          "nom": "Légifrance : arrêté du 23 avril 2007",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000465500"
+        },
+        {
+          "nom": "OPIE : bilan 2024 de l'enquête rosalie",
+          "url": "https://enquetes.insectes.org/documents/bilan_rosalie_2024.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation, elle varie beaucoup selon les régions.",
+        "Absence d'espèce semblable : à relire dans un guide."
+      ],
+      "moisRares": []
     },
     {
-      "id": "frelon-europeen", "nom": "Frelon européen", "latin": "Vespa crabro", "dessin": "dessins/frelon-europeen.svg",
-      "type": "guêpe et abeille", "couleurs": ["jaune", "roux", "noir"],
-      "taille": { "min": 18, "max": 35, "texte": "Ouvrière 18 à 23 mm, reine 25 à 35 mm" },
-      "mois": [4, 5, 6, 7, 8, 9, 10], "pic": [],
+      "id": "ver-luisant",
+      "nom": "Ver luisant",
+      "latin": "Lampyris noctiluca",
+      "dessin": "dessins/ver-luisant.svg",
+      "type": "coléoptère",
+      "couleurs": [
+        "brun",
+        "jaune"
+      ],
+      "taille": {
+        "min": 12,
+        "max": 20,
+        "texte": "Femelle : 12 à 20 mm"
+      },
+      "mois": [6, 7, 8, 9],
+      "pic": [6, 7],
+      "moisRares": [],
+      "habitat": "Prairies humides, lisières, haies et jardins peu éclairés la nuit.",
+      "rarete": "peu commun",
+      "reconnaitre": "La femelle, sans ailes, ressemble à une larve brune. Le bout de son corps brille d'une lumière vert-jaune la nuit.",
+      "ressemblante": {
+        "nom": "Lucioles (genre Luciola)",
+        "difference": "Chez les lucioles, ce sont surtout les adultes en vol qu'on voit clignoter. La femelle du ver luisant brille posée, sans clignoter."
+      },
+      "anecdote": "Ce n'est pas un ver, mais un coléoptère ! Sa larve chasse les escargots en les paralysant.",
+      "indices": [
+        "Malgré mon nom, je ne suis pas un ver.",
+        "Cherche-moi par une nuit d'été bien noire.",
+        "Une petite lumière verte dans l'herbe ? C'est peut-être moi."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "OPIE : dictionnaire, lampyre",
+          "url": "https://dico.insectes.org/letters/L/Lampyre"
+        },
+        {
+          "nom": "INPN : ver luisant",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/11545"
+        },
+        {
+          "nom": "Muséum de Londres : vers luisants",
+          "url": "https://www.nhm.ac.uk/discover/the-glimmering-world-of-glow-worms.html"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Comparaison avec l'espèce ressemblante : à relire dans un guide.",
+        "Taille : source encyclopédique, pas de mesure trouvée à l'INPN.",
+        "Meilleurs mois : estimation.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "machaon",
+      "nom": "Machaon",
+      "latin": "Papilio machaon",
+      "dessin": "dessins/machaon.svg",
+      "type": "papillon",
+      "couleurs": [
+        "jaune",
+        "noir"
+      ],
+      "taille": {
+        "min": 60,
+        "max": 80,
+        "texte": "Aile avant de 30 à 40 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9],
+      "pic": [],
+      "habitat": "Prairies, lisières, clairières et jardins, surtout à la campagne.",
+      "rarete": "commun",
+      "reconnaitre": "Grand papillon jaune quadrillé de noir, avec une bande bleue, une tache rouge et une petite queue à chaque aile arrière.",
+      "ressemblante": {
+        "nom": "Flambé (Iphiclides podalirius)",
+        "difference": "Plus pâle, il porte de longues rayures noires au lieu d'un quadrillage."
+      },
+      "anecdote": "Sa chenille mange les plantes de la famille de la carotte. Il passe l'hiver sous forme de chrysalide.",
+      "indices": [
+        "Mes grandes ailes se terminent par deux petites queues.",
+        "Cherche-moi dans les prairies et les jardins ensoleillés.",
+        "Ma chenille aime les feuilles de carotte."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "texte": "Pas de protection nationale trouvée. Des règles régionales peuvent exister.",
+        "regionale": null
+      },
+      "sources": [
+        {
+          "nom": "INPN : fiche machaon",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/54468/tab/fiche"
+        },
+        {
+          "nom": "INPN : habitats du machaon",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/54468/tab/habitats"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation (l'INPN le dit commun en zone rurale).",
+        "Protection régionale : non vérifiée.",
+        "Comparaison avec le flambé : à relire dans un guide."
+      ],
+      "moisRares": []
+    },
+    {
+      "id": "flambe",
+      "nom": "Flambé",
+      "latin": "Iphiclides podalirius",
+      "dessin": "dessins/flambe.svg",
+      "type": "papillon",
+      "couleurs": [
+        "jaune",
+        "blanc",
+        "noir"
+      ],
+      "taille": {
+        "min": 67,
+        "max": 84,
+        "texte": "67 à 84 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9],
+      "pic": [],
+      "moisRares": [],
+      "habitat": "Prairies, clairières, buissons et vergers fleuris et ensoleillés.",
+      "rarete": "peu commun",
+      "reconnaitre": "Grand papillon jaune pâle à longues rayures noires, avec des taches bleues et deux longues queues.",
+      "ressemblante": {
+        "nom": "Machaon (Papilio machaon)",
+        "difference": "Plus jaune, il est quadrillé de noir au lieu d'être rayé."
+      },
+      "anecdote": "Sa chenille mange surtout les feuilles du prunellier. Garder des haies sauvages, c'est l'aider !",
+      "indices": [
+        "Je suis rayé comme un zèbre.",
+        "Cherche-moi près des haies de prunelliers.",
+        "Mes ailes finissent par deux longues queues."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": "Île-de-France",
+        "texte": "Pas de protection nationale. Protégé en Île-de-France (arrêté du 22 juillet 1993)."
+      },
+      "sources": [
+        {
+          "nom": "INPN : flambé",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/54475"
+        },
+        {
+          "nom": "INPN : insectes protégés en Île-de-France",
+          "url": "https://inpn.mnhn.fr/reglementation/protection/listeEspecesParArrete/626"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Comparaison avec le machaon : à relire dans un guide.",
+        "Autres protections régionales : non vérifiées."
+      ]
+    },
+    {
+      "id": "paon-du-jour",
+      "nom": "Paon-du-jour",
+      "latin": "Aglais io",
+      "dessin": "dessins/paon-du-jour.svg",
+      "type": "papillon",
+      "couleurs": [
+        "rouge",
+        "brun",
+        "bleu"
+      ],
+      "taille": {
+        "min": 50,
+        "max": 60,
+        "texte": "Aile avant : environ 28 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10],
+      "pic": [7, 8, 9],
+      "moisRares": [11, 12, 1, 2],
+      "moisNote": "En hiver, seulement par temps doux, surtout dans le Sud.",
+      "habitat": "Jardins, prairies, lisières et chemins fleuris.",
+      "rarete": "commun",
+      "reconnaitre": "Ailes rouge-brun avec un grand « œil » coloré sur chacune.",
+      "ressemblante": {
+        "nom": "Aucun papillon de jour vraiment semblable en France",
+        "difference": "Ses quatre grands yeux colorés suffisent à le reconnaître."
+      },
+      "anecdote": "Ses œufs sont pondus en paquet sous les feuilles d'ortie. Un coin d'orties au jardin lui est précieux.",
+      "indices": [
+        "J'ai quatre yeux sur les ailes.",
+        "Cherche-moi sur les fleurs du jardin en été.",
+        "Mes chenilles adorent les orties."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : paon-du-jour",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/608364"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Meilleurs mois : estimation. L'INPN signale des adultes toute l'année, surtout dans le Sud.",
+        "Absence d'espèce semblable : à relire dans un guide.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "vulcain",
+      "nom": "Vulcain",
+      "latin": "Vanessa atalanta",
+      "dessin": "dessins/vulcain.svg",
+      "type": "papillon",
+      "couleurs": [
+        "noir",
+        "rouge",
+        "orange",
+        "blanc"
+      ],
+      "taille": {
+        "min": 55,
+        "max": 65,
+        "texte": "Aile avant : environ 30 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "pic": [],
+      "moisRares": [12, 1, 2],
+      "moisNote": "En hiver, seulement par temps doux, surtout dans le Sud.",
+      "habitat": "Presque partout : villes, jardins, vergers et campagne.",
+      "rarete": "commun",
+      "reconnaitre": "Ailes noires barrées d'une bande rouge-orange, avec des taches blanches au bout.",
+      "ressemblante": {
+        "nom": "Belle-Dame (Vanessa cardui)",
+        "difference": "Elle est orangée à taches noires, sans large bande rouge sur fond noir."
+      },
+      "anecdote": "C'est un grand voyageur, qui migre chaque année. En automne, il se régale de fruits trop mûrs tombés au sol.",
+      "indices": [
+        "Je porte une écharpe rouge sur un habit noir.",
+        "Cherche-moi en automne sous les arbres fruitiers.",
+        "Je suis un papillon migrateur."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : fiche vulcain",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/53741/tab/fiche"
+        },
+        {
+          "nom": "INPN : vulcain",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/53741"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Comparaison avec l'espèce ressemblante : à relire dans un guide.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "petite-tortue",
+      "nom": "Petite tortue",
+      "latin": "Aglais urticae",
+      "dessin": "dessins/petite-tortue.svg",
+      "type": "papillon",
+      "couleurs": [
+        "orange",
+        "noir",
+        "bleu"
+      ],
+      "taille": {
+        "min": 40,
+        "max": 50,
+        "texte": "40 à 50 mm"
+      },
+      "mois": [5, 6, 7, 8, 9],
+      "pic": [],
+      "moisRares": [],
+      "habitat": "Jardins, prairies et montagnes, près des orties.",
+      "rarete": "commun",
+      "reconnaitre": "Orange vif à taches noires et jaunes, avec une ligne de petites taches bleues au bord des ailes.",
+      "ressemblante": {
+        "nom": "Grande tortue (Nymphalis polychloros)",
+        "difference": "Plus grande (52 à 66 mm), elle n'a pas de taches bleues au bord des ailes avant."
+      },
+      "anecdote": "Les adultes passent l'hiver à l'abri, parfois dans un grenier ou un garage. Si tu en trouves une, laisse-la dormir.",
+      "indices": [
+        "Je porte un nom d'animal à carapace.",
+        "Cherche-moi près des orties.",
+        "Un collier de perles bleues borde mes ailes."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : fiche petite tortue",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/53754/tab/fiche"
+        },
+        {
+          "nom": "INPN : fiche grande tortue",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/53727/tab/fiche"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Taches bleues : le critère est à vérifier sur photo.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "citron",
+      "nom": "Citron",
+      "latin": "Gonepteryx rhamni",
+      "dessin": "dessins/citron.svg",
+      "type": "papillon",
+      "couleurs": [
+        "jaune",
+        "vert"
+      ],
+      "taille": {
+        "min": 50,
+        "max": 70,
+        "texte": "Aile avant : 25 à 40 mm"
+      },
+      "mois": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "pic": [],
+      "moisRares": [],
+      "habitat": "Haies, lisières et zones humides, près des bourdaines et des nerpruns.",
+      "rarete": "commun",
+      "reconnaitre": "Ailes en forme de feuille pointue. Le mâle est jaune vif, la femelle blanc verdâtre.",
+      "ressemblante": {
+        "nom": "Citron de Provence (Gonepteryx cleopatra)",
+        "difference": "Le mâle a une grande zone orange sur les ailes avant. Les femelles sont difficiles à distinguer."
+      },
+      "anecdote": "C'est l'un des premiers papillons visibles dans l'année : on peut le croiser dès février !",
+      "indices": [
+        "Je porte le nom d'un fruit.",
+        "Cherche-moi dès les premiers beaux jours, le long des haies.",
+        "Posé, je ressemble à une feuille."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : citron",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/54417"
+        },
+        {
+          "nom": "INPN : citron de Provence",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/54419"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "pieride-du-chou",
+      "nom": "Piéride du chou",
+      "latin": "Pieris brassicae",
+      "dessin": "dessins/pieride-du-chou.svg",
+      "type": "papillon",
+      "couleurs": [
+        "blanc",
+        "noir"
+      ],
+      "taille": {
+        "min": 50,
+        "max": 70,
+        "texte": "Aile avant : 25 à 35 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "pic": [],
+      "moisRares": [],
+      "habitat": "Jardins, potagers, prairies et cultures.",
+      "rarete": "commun",
+      "reconnaitre": "Grand papillon blanc au bout des ailes noir. La femelle a deux taches noires sur chaque aile avant.",
+      "ressemblante": {
+        "nom": "Piéride de la rave (Pieris rapae)",
+        "difference": "Plus petite, avec une tache noire limitée à la pointe de l'aile."
+      },
+      "anecdote": "Comme son nom l'indique, sa chenille adore les feuilles de chou.",
+      "indices": [
+        "Je suis tout blanc, avec le bout des ailes noir.",
+        "Cherche-moi au potager.",
+        "Les choux sont mon repas préféré."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : piéride du chou",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/54342"
+        },
+        {
+          "nom": "INPN : piéride de la rave",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/219831"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : l'INPN la dit commune.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "azure-commun",
+      "nom": "Azuré commun",
+      "latin": "Polyommatus icarus",
+      "dessin": "dessins/azure-commun.svg",
+      "type": "papillon",
+      "couleurs": [
+        "bleu",
+        "violet",
+        "brun"
+      ],
+      "taille": {
+        "min": 24,
+        "max": 36,
+        "texte": "24 à 36 mm"
+      },
+      "mois": [4, 5, 6, 7, 8, 9, 10],
+      "pic": [],
+      "moisRares": [3, 11],
+      "habitat": "Prairies, pelouses, talus et friches, près des lotiers et des trèfles.",
+      "rarete": "commun",
+      "reconnaitre": "Petit papillon. Le mâle est bleu violet avec un fin bord blanc. Le dessous est gris-beige à points.",
+      "ressemblante": {
+        "nom": "Azuré bleu-céleste (Lysandra bellargus)",
+        "difference": "Son bleu est plus éclatant et le bord blanc de ses ailes est coupé de petits traits noirs."
+      },
+      "anecdote": "La femelle est souvent brune : on croirait deux espèces différentes !",
+      "indices": [
+        "Je suis un petit morceau de ciel.",
+        "Cherche-moi dans les prairies fleuries.",
+        "Ma chenille aime le lotier et le trèfle."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : azuré de la bugrane (son autre nom)",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/54279/tab/habitats"
+        },
+        {
+          "nom": "Futura : azuré de la bugrane",
+          "url": "https://www.futura-sciences.com/planete/definitions/zoologie-azure-bugrane-9380/"
+        },
+        {
+          "nom": "LPO Tarn : reconnaître les azurés",
+          "url": "https://tarn.lpo.fr/wp-content/uploads/2020/10/Aide-a-la-determination-des-Azures-v3.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : abondant selon Futura, pas de donnée INPN trouvée.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "moro-sphinx",
+      "nom": "Moro-sphinx",
+      "latin": "Macroglossum stellatarum",
+      "dessin": "dessins/moro-sphinx.svg",
+      "type": "papillon",
+      "couleurs": [
+        "brun",
+        "gris",
+        "orange"
+      ],
+      "taille": {
+        "min": 40,
+        "max": 55,
+        "texte": "Environ 40 à 55 mm"
+      },
+      "mois": [4, 5, 6, 7, 8, 9, 10],
+      "pic": [],
+      "moisRares": [],
+      "habitat": "Jardins, balcons fleuris et prairies.",
+      "rarete": "commun",
+      "reconnaitre": "Gros corps gris-brun, ailes arrière orange et vol sur place devant les fleurs, comme un colibri.",
+      "ressemblante": {
+        "nom": "Sphinx gazé (Hemaris fuciformis)",
+        "difference": "Ses ailes sont en grande partie transparentes."
+      },
+      "anecdote": "Il butine sans se poser, avec sa longue trompe, et vole en plein jour.",
+      "indices": [
+        "On me prend souvent pour un colibri.",
+        "Cherche-moi devant les fleurs du balcon ou du jardin.",
+        "Je butine sans me poser."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "SHNA : le moro-sphinx (PDF)",
+          "url": "https://observatoire.shna-ofab.fr/fichiers/bn5-interieur-total-light-pages-7-16-le-moro-sphinx-macroglossum-stellatarum_1449761054.pdf"
+        },
+        {
+          "nom": "Sphinx du Lot (PDF)",
+          "url": "https://cdnfiles1.biolovision.net/www.faune-tarn-aveyron.org/userfiles/Sphingids-du-Lot.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Comparaison avec l'espèce ressemblante : à relire dans un guide.",
+        "Taille : les sources vont de 36 à 80 mm. Pas de mesure trouvée à l'INPN.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "grand-paon-de-nuit",
+      "nom": "Grand paon de nuit",
+      "latin": "Saturnia pyri",
+      "dessin": "dessins/grand-paon-de-nuit.svg",
+      "type": "papillon",
+      "couleurs": [
+        "brun",
+        "gris"
+      ],
+      "taille": {
+        "min": 100,
+        "max": 150,
+        "texte": "Environ 100 à 150 mm"
+      },
+      "mois": [4, 5, 6],
+      "pic": [5],
+      "moisRares": [3],
+      "habitat": "Vergers, jardins, parcs et bois clairs, surtout dans le Sud.",
+      "rarete": "rare",
+      "reconnaitre": "Papillon de nuit géant, brun-gris, avec un « œil » rond sur chaque aile.",
+      "ressemblante": {
+        "nom": "Petit paon de nuit (Saturnia pavonia)",
+        "difference": "Il est nettement plus petit."
+      },
+      "anecdote": "C'est le plus grand papillon d'Europe !",
+      "indices": [
+        "Je suis un géant de la nuit.",
+        "Cherche-moi au printemps, autour des lumières et des vergers.",
+        "J'ai un œil sur chaque aile."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": "Île-de-France",
+        "texte": "Pas de protection nationale. Protégé en Île-de-France (arrêté du 22 juillet 1993)."
+      },
+      "sources": [
+        {
+          "nom": "INPN : statuts du grand paon de nuit",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/54713/tab/statut"
+        },
+        {
+          "nom": "UKMoths : Saturnia pyri",
+          "url": "https://ukmoths.org.uk/species/saturnia-pyri"
+        },
+        {
+          "nom": "INPN : insectes protégés en Île-de-France",
+          "url": "https://inpn.mnhn.fr/reglementation/protection/listeEspecesParArrete/626"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Comparaison avec l'espèce ressemblante : à relire dans un guide.",
+        "Taille : les sources vont de 100 à 200 mm. J'ai écarté les valeurs les plus extrêmes.",
+        "Mois : source généraliste (fin mars à juin).",
+        "Autres protections régionales : non vérifiées."
+      ]
+    },
+    {
+      "id": "abeille-domestique",
+      "nom": "Abeille domestique",
+      "latin": "Apis mellifera",
+      "dessin": "dessins/abeille-domestique.svg",
+      "type": "abeille ou guêpe",
+      "couleurs": [
+        "brun",
+        "orange",
+        "noir"
+      ],
+      "taille": {
+        "min": 11,
+        "max": 20,
+        "texte": "Ouvrière 11 à 13 mm, reine 15 à 20 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10],
+      "pic": [],
+      "moisRares": [11, 12, 1, 2],
+      "moisNote": "En hiver, seulement par temps doux.",
+      "habitat": "Partout où il y a des fleurs, près des ruches ou d'arbres creux.",
+      "rarete": "commun",
+      "reconnaitre": "Corps brun velu, abdomen rayé de brun et d'ambre, pelotes de pollen sur les pattes arrière.",
+      "ressemblante": {
+        "nom": "Éristale (Eristalis tenax), une mouche",
+        "difference": "Elle n'a que deux ailes, de très gros yeux et de courtes antennes. Elle ne pique pas."
+      },
+      "anecdote": "Une colonie peut compter jusqu'à 80 000 abeilles.",
+      "indices": [
+        "Je transporte du pollen sur mes pattes.",
+        "Cherche-moi sur les fleurs, dès qu'il fait doux.",
+        "Grâce à moi, tu as du miel."
+      ],
+      "pique": true,
+      "danger": "Peut piquer si elle se sent menacée. Ne t'approche pas des ruches. En cas de gêne pour respirer, de malaise, de gonflement du visage ou de piqûre dans la bouche, appelle le 15 ou le 112.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : abeille domestique",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/53089"
+        },
+        {
+          "nom": "CARI : conduite du rucher (PDF)",
+          "url": "https://www.cari.be/IMG/pdf/136_conduite.pdf"
+        },
+        {
+          "nom": "OPIE, Spipoll : reconnaître les mouches (PDF)",
+          "url": "https://spipoll.insectes.org/ressources/Fiche_Dipteres.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Mois : estimation. Elle peut sortir en hiver dès 8 à 10 °C.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "bourdon-terrestre",
+      "nom": "Bourdon terrestre",
+      "latin": "Bombus terrestris",
+      "dessin": "dessins/bourdon-terrestre.svg",
+      "type": "abeille ou guêpe",
+      "couleurs": [
+        "noir",
+        "jaune",
+        "blanc"
+      ],
+      "taille": {
+        "min": 11,
+        "max": 23,
+        "texte": "11 à 23 mm, la reine est la plus grande"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10],
+      "pic": [],
+      "moisRares": [11, 12, 1, 2],
+      "moisNote": "En hiver, surtout près de la Méditerranée.",
+      "habitat": "Jardins, prairies et lisières. Il niche dans le sol.",
+      "rarete": "commun",
+      "reconnaitre": "Gros corps velu et noir, deux bandes jaunes et le bout de l'abdomen blanc.",
+      "ressemblante": {
+        "nom": "Bourdon lucorum (Bombus lucorum)",
+        "difference": "Presque impossible à distinguer à l'œil nu. Ses bandes sont souvent d'un jaune plus citron."
+      },
+      "anecdote": "La reine fonde souvent sa colonie dans un ancien trou de rongeur.",
+      "indices": [
+        "Je suis rond et tout velu.",
+        "Cherche-moi sur les fleurs dès le mois de mars.",
+        "Mon nid se cache sous terre."
+      ],
+      "pique": true,
+      "danger": "La femelle peut piquer, mais seulement si on la dérange ou près du nid. En cas de gêne pour respirer, de malaise, de gonflement du visage ou de piqûre dans la bouche, appelle le 15 ou le 112.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : bourdon terrestre",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/53104"
+        },
+        {
+          "nom": "CARI : les bourdons (PDF)",
+          "url": "https://www.cari.be/IMG/pdf/189_infographie2.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Comparaison avec l'espèce ressemblante : à relire dans un guide.",
+        "Mois : début en mars d'après le CARI, la fin est une estimation.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "xylocope-violet",
+      "nom": "Xylocope violet",
+      "latin": "Xylocopa violacea",
+      "dessin": "dessins/xylocope-violet.svg",
+      "type": "abeille ou guêpe",
+      "couleurs": [
+        "noir",
+        "violet",
+        "bleu"
+      ],
+      "taille": {
+        "min": 20,
+        "max": 30,
+        "texte": "20 à 30 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10],
+      "pic": [],
+      "moisRares": [2, 11],
+      "habitat": "Jardins et lisières ensoleillés, avec du bois mort.",
+      "rarete": "commun",
+      "reconnaitre": "Très grosse abeille noire aux ailes à reflets violets, au vol bruyant.",
+      "ressemblante": {
+        "nom": "Xylocope Xylocopa valga",
+        "difference": "Presque identique : il faut une loupe pour comparer les antennes."
+      },
+      "anecdote": "On l'appelle aussi abeille charpentière, car elle creuse son nid dans le bois mort.",
+      "indices": [
+        "Je fais beaucoup de bruit en volant.",
+        "Cherche-moi près du bois mort, au soleil.",
+        "Mes ailes brillent en violet."
+      ],
+      "pique": true,
+      "danger": "Paisible. Le mâle n'a pas de dard, la femelle ne pique que pour se défendre. En cas de gêne pour respirer, de malaise, de gonflement du visage ou de piqûre dans la bouche, appelle le 15 ou le 112.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "Faune Auvergne : les xylocopes (PDF)",
+          "url": "https://cdnfiles1.biolovision.net/www.faune-auvergne.org/userfiles/Documentations/FicheXylocopa.pdf"
+        },
+        {
+          "nom": "Anigaido : xylocope",
+          "url": "https://www.anigaido.com/animaux/insectes/xylocope"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation, plus présent dans le Sud.",
+        "Taille et mois : pas de source INPN ou OPIE trouvée.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "guepe-commune",
+      "nom": "Guêpe commune",
+      "latin": "Vespula vulgaris",
+      "dessin": "dessins/guepe-commune.svg",
+      "type": "abeille ou guêpe",
+      "couleurs": [
+        "jaune",
+        "noir"
+      ],
+      "taille": {
+        "min": 12,
+        "max": 20,
+        "texte": "Ouvrière 12 à 17 mm, reine environ 20 mm"
+      },
+      "mois": [4, 5, 6, 7, 8, 9, 10],
+      "pic": [],
+      "moisRares": [],
+      "habitat": "Jardins, bois et maisons. Le nid est caché dans le sol ou un endroit sombre.",
+      "rarete": "commun",
+      "reconnaitre": "Corps jaune et noir presque sans poils, taille très fine et souvent une marque noire en forme d'ancre sur la face.",
+      "ressemblante": {
+        "nom": "Guêpe germanique (Vespula germanica)",
+        "difference": "Très proche. Elle a plutôt de petits points noirs sur la face, et son nid est gris."
+      },
+      "anecdote": "Son nid ressemble à du papier : elle le fabrique avec du bois mâché.",
+      "indices": [
+        "Je suis jaune et noire, avec une taille très fine.",
+        "Je m'invite aux pique-niques.",
+        "Mon nid ressemble à du papier."
+      ],
+      "pique": true,
+      "danger": "Pique, surtout près de son nid. Éloigne-toi sans gestes brusques. En cas de gêne pour respirer, de malaise, de gonflement du visage ou de piqûre dans la bouche, appelle le 15 ou le 112.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : guêpe commune",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/52903"
+        },
+        {
+          "nom": "CARI : les guêpes (PDF)",
+          "url": "https://www.cari.be/IMG/pdf/190_guepes.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Marques sur la face et anecdote : connaissances générales, à relire dans un guide.",
+        "Taille : source encyclopédique.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "frelon-europeen",
+      "nom": "Frelon européen",
+      "latin": "Vespa crabro",
+      "dessin": "dessins/frelon-europeen.svg",
+      "type": "abeille ou guêpe",
+      "couleurs": [
+        "jaune",
+        "brun",
+        "noir"
+      ],
+      "taille": {
+        "min": 18,
+        "max": 35,
+        "texte": "Ouvrière 18 à 23 mm, reine 25 à 35 mm"
+      },
+      "mois": [4, 5, 6, 7, 8, 9, 10],
+      "pic": [],
       "habitat": "Bois, jardins et vergers. Il niche souvent dans un arbre creux, un grenier ou un hangar.",
       "rarete": "commun",
       "reconnaitre": "Abdomen surtout jaune à dessins noirs, avec des taches rousses sur la tête et le thorax.",
-      "ressemblante": { "nom": "Frelon asiatique (Vespa velutina)", "difference": "Il est surtout noir, avec le bout des pattes jaune." },
+      "ressemblante": {
+        "nom": "Frelon asiatique (Vespa velutina)",
+        "difference": "Il est surtout noir, avec le bout des pattes jaune."
+      },
       "anecdote": "Son nid est fabriqué avec des fibres de bois mâché. La colonie compte au plus quelques centaines d'individus.",
-      "indices": ["Je suis plus gros qu'une guêpe.", "Cherche-moi près des vieux arbres creux.", "Garde tes distances, surtout près de mon nid !"],
-      "pique": true, "danger": "Pique. Ne t'approche pas de son nid. En cas de gêne pour respirer, de malaise, de gonflement du visage ou de piqûre dans la bouche, appelle le 15 ou le 112.",
-      "protection": { "nationale": false, "texte": "Pas de protection nationale connue." },
-      "sources": [
-        { "nom": "MNHN : reconnaître les frelons (PDF)", "url": "https://frelonasiatique.mnhn.fr/wp-content/uploads/sites/10/2021/10/Fiches_Identification_Vespa_velutina_MNHN.pdf" },
-        { "nom": "INPN : frelon asiatique", "url": "https://inpn.mnhn.fr/espece/cd_nom/433589" },
-        { "nom": "CARI : le frelon (PDF)", "url": "https://www.cari.be/IMG/pdf/191_frelon.pdf" }
+      "indices": [
+        "Je suis plus gros qu'une guêpe.",
+        "Cherche-moi près des vieux arbres creux.",
+        "Garde tes distances, surtout près de mon nid !"
       ],
-      "aConfirmer": ["Rareté : estimation.", "Mois de présence : source apicole, pas de période trouvée à l'INPN.", "Protection régionale : non vérifiée."]
+      "pique": true,
+      "danger": "Pique. Ne t'approche pas de son nid. En cas de gêne pour respirer, de malaise, de gonflement du visage ou de piqûre dans la bouche, appelle le 15 ou le 112.",
+      "protection": {
+        "nationale": false,
+        "texte": "Pas de protection nationale connue.",
+        "regionale": null
+      },
+      "sources": [
+        {
+          "nom": "MNHN : reconnaître les frelons (PDF)",
+          "url": "https://frelonasiatique.mnhn.fr/wp-content/uploads/sites/10/2021/10/Fiches_Identification_Vespa_velutina_MNHN.pdf"
+        },
+        {
+          "nom": "INPN : frelon asiatique",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/433589"
+        },
+        {
+          "nom": "CARI : le frelon (PDF)",
+          "url": "https://www.cari.be/IMG/pdf/191_frelon.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Mois de présence : source apicole, pas de période trouvée à l'INPN.",
+        "Protection régionale : non vérifiée."
+      ],
+      "moisRares": []
+    },
+    {
+      "id": "frelon-asiatique",
+      "nom": "Frelon asiatique",
+      "latin": "Vespa velutina",
+      "dessin": "dessins/frelon-asiatique.svg",
+      "type": "abeille ou guêpe",
+      "couleurs": [
+        "noir",
+        "orange",
+        "jaune"
+      ],
+      "taille": {
+        "min": 17,
+        "max": 32,
+        "texte": "17 à 32 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "pic": [],
+      "moisRares": [],
+      "habitat": "Villes, jardins et bords de rivières. Ses grands nids sont souvent cachés en haut des arbres.",
+      "rarete": "commun",
+      "reconnaitre": "Surtout noir, avec un large anneau orange sur l'abdomen et le bout des pattes jaune.",
+      "ressemblante": {
+        "nom": "Frelon européen (Vespa crabro)",
+        "difference": "Il est un peu plus grand, avec un abdomen surtout jaune et des taches rousses."
+      },
+      "anecdote": "Arrivé en France en 2004, il a colonisé toute la France métropolitaine, sauf la Corse. Il chasse les abeilles devant les ruches.",
+      "indices": [
+        "Je porte des chaussettes jaunes.",
+        "Je viens de loin et je suis arrivé en 2004.",
+        "Attention, ne t'approche jamais de mon nid !"
+      ],
+      "pique": true,
+      "danger": "Pique, et défend son nid en groupe. Reste loin du nid et signale-le à ta mairie sans y toucher. En cas de gêne pour respirer, de malaise, de gonflement du visage ou de piqûre dans la bouche, appelle le 15 ou le 112.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Non protégé : c'est une espèce exotique envahissante."
+      },
+      "sources": [
+        {
+          "nom": "INPN : frelon asiatique",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/433589"
+        },
+        {
+          "nom": "MNHN : plan national frelon (PDF)",
+          "url": "https://frelonasiatique.mnhn.fr/wp-content/uploads/sites/10/2024/04/Strategie-et-plan-national-de-lutte-contre-le-frelon-asiatique-a-pattes-jaunes-v2024.pdf"
+        },
+        {
+          "nom": "MNHN : reconnaître les frelons (PDF)",
+          "url": "https://frelonasiatique.mnhn.fr/wp-content/uploads/sites/10/2021/10/Fiches_Identification_Vespa_velutina_MNHN.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "gendarme",
+      "nom": "Gendarme",
+      "latin": "Pyrrhocoris apterus",
+      "dessin": "dessins/gendarme.svg",
+      "type": "punaise",
+      "couleurs": [
+        "rouge",
+        "noir"
+      ],
+      "taille": {
+        "min": 10,
+        "max": 12,
+        "texte": "10 à 12 mm"
+      },
+      "mois": [3, 4, 5, 6, 7, 8, 9, 10],
+      "pic": [],
+      "moisRares": [11, 2],
+      "habitat": "Au pied des arbres, des murs et des mauves, souvent en groupe au soleil.",
+      "rarete": "commun",
+      "reconnaitre": "Dos rouge et noir, avec deux gros points noirs ronds.",
+      "ressemblante": {
+        "nom": "Punaise de la jusquiame (Corizus hyoscyami)",
+        "difference": "Elle porte une seule tache noire au milieu du dos, au lieu de deux points."
+      },
+      "anecdote": "Il vit souvent en grands groupes et s'accouple dès le tout début du printemps.",
+      "indices": [
+        "Je vis en groupe.",
+        "Cherche-moi au soleil, au pied des arbres.",
+        "Mon nom fait penser à un uniforme."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : fiche gendarme",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/51677/tab/fiche"
+        },
+        {
+          "nom": "INRAE Ephytia : gendarmes",
+          "url": "https://ephytia.inrae.fr/en/C/25132/JardiBiodiv-Gendarmes-Bugs"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Mois : estimation, pas de période trouvée à l'INPN.",
+        "Taille : sources généralistes.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "punaise-arlequin",
+      "nom": "Punaise arlequin",
+      "latin": "Graphosoma italicum",
+      "dessin": "dessins/punaise-arlequin.svg",
+      "type": "punaise",
+      "couleurs": [
+        "rouge",
+        "noir"
+      ],
+      "taille": {
+        "min": 8,
+        "max": 12,
+        "texte": "8 à 12 mm"
+      },
+      "mois": [4, 5, 6, 7, 8, 9, 10],
+      "pic": [6, 7, 8],
+      "moisRares": [],
+      "habitat": "Prairies et jardins ensoleillés, sur les fleurs en ombelle : carotte sauvage, fenouil, angélique.",
+      "rarete": "commun",
+      "reconnaitre": "Corps en forme de bouclier, rouge à longues rayures noires.",
+      "ressemblante": {
+        "nom": "Punaise à damier (Graphosoma semipunctatum)",
+        "difference": "Elle a des points noirs, et non des rayures, juste derrière la tête."
+      },
+      "anecdote": "Elle suce la sève et les graines des plantes de la famille de la carotte.",
+      "indices": [
+        "Je porte un pyjama rayé rouge et noir.",
+        "Cherche-moi sur la carotte sauvage.",
+        "J'ai la forme d'un bouclier."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas. Elle peut dégager une mauvaise odeur si on la dérange.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : punaise arlequin",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/51610"
+        },
+        {
+          "nom": "Naturalistes vendéens : Graphosoma italicum (PDF)",
+          "url": "https://naturalistes-vendeens.org/wp-content/uploads/2026/02/Graphosoma_italicum.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Comparaison avec l'espèce ressemblante : à relire dans un guide.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "mante-religieuse",
+      "nom": "Mante religieuse",
+      "latin": "Mantis religiosa",
+      "dessin": "dessins/mante-religieuse.svg",
+      "type": "sauterelle, grillon ou mante",
+      "couleurs": [
+        "vert",
+        "brun"
+      ],
+      "taille": {
+        "min": 43,
+        "max": 88,
+        "texte": "43 à 88 mm, la femelle est plus grande"
+      },
+      "mois": [8, 9, 10],
+      "pic": [],
+      "moisRares": [7, 11],
+      "habitat": "Hautes herbes, friches et broussailles bien ensoleillées.",
+      "rarete": "peu commun",
+      "reconnaitre": "Long corps vert ou brun, tête triangulaire et pattes avant repliées comme pour prier.",
+      "ressemblante": {
+        "nom": "Mante décolorée (Iris oratoria)",
+        "difference": "Plus petite, elle a de grandes taches colorées sur les ailes arrière, visibles quand elle les ouvre."
+      },
+      "anecdote": "Elle pond dans une mousse qui durcit, l'oothèque. Elle peut contenir plusieurs centaines d'œufs et les protège tout l'hiver.",
+      "indices": [
+        "Je reste immobile, les pattes repliées.",
+        "Cherche-moi à la fin de l'été, dans les hautes herbes.",
+        "Ma tête est un triangle."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas. Elle peut pincer avec ses pattes avant si on la saisit.",
+      "protection": {
+        "nationale": false,
+        "regionale": "Île-de-France",
+        "texte": "Pas de protection nationale. Protégée en Île-de-France (arrêté du 22 juillet 1993)."
+      },
+      "sources": [
+        {
+          "nom": "Chambre d'agriculture : la mante (PDF)",
+          "url": "https://hautsdefrance.chambre-agriculture.fr/fileadmin/user_upload/National/FAL_commun/publications/Hauts-de-France/Fiche_mante.pdf"
+        },
+        {
+          "nom": "Faune PACA : les mantes (PDF)",
+          "url": "https://cdnfiles1.biolovision.net/www.faune-paca.org/userfiles/Mantes/MantesVF2.pdf"
+        },
+        {
+          "nom": "INPN : insectes protégés en Île-de-France",
+          "url": "https://inpn.mnhn.fr/reglementation/protection/listeEspecesParArrete/626"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Comparaison avec l'espèce ressemblante : à relire dans un guide.",
+        "Taille : source grand public.",
+        "Autres protections régionales : non vérifiées."
+      ]
+    },
+    {
+      "id": "grande-sauterelle-verte",
+      "nom": "Grande sauterelle verte",
+      "latin": "Tettigonia viridissima",
+      "dessin": "dessins/grande-sauterelle-verte.svg",
+      "type": "sauterelle, grillon ou mante",
+      "couleurs": [
+        "vert",
+        "brun"
+      ],
+      "taille": {
+        "min": 28,
+        "max": 42,
+        "texte": "28 à 42 mm, sans les ailes"
+      },
+      "mois": [7, 8, 9, 10],
+      "pic": [],
+      "moisRares": [],
+      "habitat": "Hautes herbes, haies, buissons et jardins.",
+      "rarete": "commun",
+      "reconnaitre": "Grande et toute verte, avec une ligne brune sur le dos, de longues ailes et des antennes plus longues que le corps.",
+      "ressemblante": {
+        "nom": "Sauterelle cymbalière (Tettigonia cantans)",
+        "difference": "Ses ailes sont plus courtes : chez la femelle, l'organe de ponte les dépasse nettement."
+      },
+      "anecdote": "La longue pointe au bout de la femelle n'est pas un dard : elle sert à pondre ses œufs.",
+      "indices": [
+        "Mes antennes sont plus longues que moi.",
+        "Cherche-moi en été, dans les hautes herbes.",
+        "Je suis toute verte, avec une ligne brune sur le dos."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas. Elle peut mordre si on la saisit.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : fiche grande sauterelle verte",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/65774/tab/fiche"
+        },
+        {
+          "nom": "Picardie Nature : grande sauterelle verte (PDF)",
+          "url": "https://picardie-nature.org/IMG/pdf/fiche_espece_grande_sauterelle_verte.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Taille : source généraliste.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "grillon-champetre",
+      "nom": "Grillon champêtre",
+      "latin": "Gryllus campestris",
+      "dessin": "dessins/grillon-champetre.svg",
+      "type": "sauterelle, grillon ou mante",
+      "couleurs": [
+        "noir",
+        "brun"
+      ],
+      "taille": {
+        "min": 17,
+        "max": 23,
+        "texte": "17 à 23 mm"
+      },
+      "mois": [4, 5, 6, 7],
+      "pic": [5, 6],
+      "moisRares": [],
+      "habitat": "Prairies et pelouses sèches et ensoleillées.",
+      "rarete": "commun",
+      "reconnaitre": "Gros grillon noir à tête ronde et brillante, avec une tache jaunâtre à la base des ailes.",
+      "ressemblante": {
+        "nom": "Grillon provençal (Gryllus bimaculatus)",
+        "difference": "Il ne creuse pas de terrier et son chant est plus aigu et plus fort."
+      },
+      "anecdote": "Il creuse un terrier qui peut atteindre 20 cm. Le mâle chante souvent devant sa porte.",
+      "indices": [
+        "Cri-cri ! Tu m'entends avant de me voir.",
+        "Cherche-moi au printemps, dans les prairies au soleil.",
+        "J'habite un petit terrier."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "INPN : grillon champêtre",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/65910"
+        },
+        {
+          "nom": "Techno-Science : grillon provençal",
+          "url": "https://www.techno-science.net/fr/definitions/gryllus-bimaculatus"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Taille : source encyclopédique.",
+        "Meilleurs mois : estimation.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "libellule-deprimee",
+      "nom": "Libellule déprimée",
+      "latin": "Libellula depressa",
+      "dessin": "dessins/libellule-deprimee.svg",
+      "type": "libellule",
+      "couleurs": [
+        "bleu",
+        "jaune",
+        "brun"
+      ],
+      "taille": {
+        "min": 35,
+        "max": 50,
+        "texte": "Abdomen : 21 à 31 mm"
+      },
+      "mois": [4, 5, 6, 7, 8, 9],
+      "pic": [],
+      "moisRares": [],
+      "habitat": "Mares, étangs et bassins de jardin, même récents.",
+      "rarete": "commun",
+      "reconnaitre": "Abdomen large et aplati, bleu avec des taches jaunes chez le mâle, brun et jaune chez la femelle. Base des ailes brun foncé.",
+      "ressemblante": {
+        "nom": "Libellule fauve (Libellula fulva)",
+        "difference": "Son abdomen est nettement plus étroit."
+      },
+      "anecdote": "Elle n'est pas triste ! « Déprimée » veut dire ici « aplatie », comme son abdomen.",
+      "indices": [
+        "Mon nom semble triste, mais je suis juste aplatie.",
+        "Cherche-moi près des mares.",
+        "Le mâle est bleu, la femelle est jaune et brune."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "LPO Occitanie : fiche libellules (PDF)",
+          "url": "https://occitanie.lpo.fr/wp-content/uploads/2020/04/fiche2005libellule.pdf"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : la LPO Occitanie la dit commune.",
+        "Comparaison avec l'espèce ressemblante : à relire dans un guide.",
+        "Taille : la LPO ne précise pas la partie mesurée. J'ai supposé l'abdomen.",
+        "Mois : source peu fiable, à vérifier.",
+        "Protection régionale : non vérifiée."
+      ]
+    },
+    {
+      "id": "calopteryx-eclatant",
+      "nom": "Caloptéryx éclatant",
+      "latin": "Calopteryx splendens",
+      "dessin": "dessins/calopteryx-eclatant.svg",
+      "type": "libellule",
+      "couleurs": [
+        "bleu",
+        "vert"
+      ],
+      "taille": {
+        "min": 40,
+        "max": 50,
+        "texte": "Abdomen : 33 à 41 mm"
+      },
+      "mois": [5, 6, 7, 8, 9],
+      "pic": [],
+      "moisRares": [4, 10],
+      "habitat": "Rivières et ruisseaux à courant lent, bordés de plantes.",
+      "rarete": "commun",
+      "reconnaitre": "Fin corps bleu-vert métallique. Le mâle a une large tache bleu foncé sur chaque aile, la femelle a des ailes verdâtres.",
+      "ressemblante": {
+        "nom": "Caloptéryx vierge (Calopteryx virgo)",
+        "difference": "Les ailes du mâle sont sombres presque en entier."
+      },
+      "anecdote": "On l'appelle aussi « demoiselle ». Comme ses cousines, il replie ses ailes au repos.",
+      "indices": [
+        "Mon corps brille comme du métal.",
+        "Cherche-moi au bord des rivières calmes.",
+        "Je vole en papillonnant, mais je suis une demoiselle."
+      ],
+      "pique": false,
+      "danger": "Ne pique pas.",
+      "protection": {
+        "nationale": false,
+        "regionale": null,
+        "texte": "Pas de protection nationale connue."
+      },
+      "sources": [
+        {
+          "nom": "Faune Tarn-Aveyron : les caloptéryx (PDF)",
+          "url": "https://cdnfiles1.biolovision.net/www.faune-tarn-aveyron.org/userfiles/DiaporamaCalopteryx.pdf"
+        },
+        {
+          "nom": "INPN : caloptéryx vierge",
+          "url": "https://inpn.mnhn.fr/espece/cd_nom/65086"
+        }
+      ],
+      "aConfirmer": [
+        "Rareté : estimation.",
+        "Mois : période trouvée à l'INPN pour une espèce voisine, à vérifier.",
+        "Repos ailes repliées : connaissances générales.",
+        "Protection régionale : non vérifiée."
+      ]
     }
   ]
 }
